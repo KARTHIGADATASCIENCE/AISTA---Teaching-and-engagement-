@@ -1,0 +1,8 @@
+{
+  "name": "AISTA – AI Teaching & Student Engagement Assistant",
+  "description": "A real-time classroom assistant that monitors student engagement, provides automatic teaching suggestions, and generates study materials from live or recorded sessions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
